@@ -1,0 +1,22 @@
+[
+  { "email": "cliente1@ecommerce.local", "password": "123456", "searchTerm": "Notebook", "category": "Electronics", "productId": 191, "quantity": 1 },
+  { "email": "cliente2@ecommerce.local", "password": "123456", "searchTerm": "Smartphone", "category": "Computers", "productId": 192, "quantity": 1 },
+  { "email": "cliente3@ecommerce.local", "password": "123456", "searchTerm": "Headphone", "category": "Smartphones", "productId": 193, "quantity": 1 },
+  { "email": "cliente4@ecommerce.local", "password": "123456", "searchTerm": "Keyboard", "category": "Gaming", "productId": 194, "quantity": 1 },
+  { "email": "cliente5@ecommerce.local", "password": "123456", "searchTerm": "Monitor", "category": "Books", "productId": 195, "quantity": 1 },
+  { "email": "cliente6@ecommerce.local", "password": "123456", "searchTerm": "JavaScript", "category": "Home", "productId": 196, "quantity": 1 },
+  { "email": "cliente7@ecommerce.local", "password": "123456", "searchTerm": "Cadeira", "category": "Sports", "productId": 197, "quantity": 1 },
+  { "email": "cliente8@ecommerce.local", "password": "123456", "searchTerm": "Camera", "category": "Audio", "productId": 198, "quantity": 1 },
+  { "email": "cliente9@ecommerce.local", "password": "123456", "searchTerm": "Smart TV", "category": "Kitchen", "productId": 199, "quantity": 1 },
+  { "email": "cliente10@ecommerce.local", "password": "123456", "searchTerm": "Running", "category": "Fashion", "productId": 200, "quantity": 1 },
+  { "email": "cliente11@ecommerce.local", "password": "123456", "searchTerm": "Notebook", "category": "Electronics", "productId": 391, "quantity": 1 },
+  { "email": "cliente12@ecommerce.local", "password": "123456", "searchTerm": "Smartphone", "category": "Computers", "productId": 392, "quantity": 1 },
+  { "email": "cliente13@ecommerce.local", "password": "123456", "searchTerm": "Headphone", "category": "Smartphones", "productId": 393, "quantity": 1 },
+  { "email": "cliente14@ecommerce.local", "password": "123456", "searchTerm": "Keyboard", "category": "Gaming", "productId": 394, "quantity": 1 },
+  { "email": "cliente15@ecommerce.local", "password": "123456", "searchTerm": "Monitor", "category": "Books", "productId": 395, "quantity": 1 },
+  { "email": "cliente16@ecommerce.local", "password": "123456", "searchTerm": "JavaScript", "category": "Home", "productId": 396, "quantity": 1 },
+  { "email": "cliente17@ecommerce.local", "password": "123456", "searchTerm": "Cadeira", "category": "Sports", "productId": 397, "quantity": 1 },
+  { "email": "cliente18@ecommerce.local", "password": "123456", "searchTerm": "Camera", "category": "Audio", "productId": 398, "quantity": 1 },
+  { "email": "cliente19@ecommerce.local", "password": "123456", "searchTerm": "Smart TV", "category": "Kitchen", "productId": 399, "quantity": 1 },
+  { "email": "cliente20@ecommerce.local", "password": "123456", "searchTerm": "Running", "category": "Fashion", "productId": 400, "quantity": 1 }
+]
