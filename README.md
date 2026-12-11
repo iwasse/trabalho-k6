@@ -13,6 +13,8 @@ trabalho-k6/
 ├── .env.example                     # Exemplo de variáveis de ambiente suportadas
 ├── .gitignore                       # Arquivos ignorados pelo Git
 ├── README.md                        # Documentação do projeto e mapeamento dos conceitos
+├── reports/
+│   └── k6-web-dashboard.html        # Relatório HTML exportado do k6 Web Dashboard
 └── src/
     ├── main.js                      # Ponto de entrada (options, setup e cenários)
     ├── config/
@@ -64,6 +66,12 @@ trabalho-k6/
      -e THINK_TIME_MAX=1.8 \
      src/main.js
    ```
+
+5. **Executar gerando o relatório HTML do Web Dashboard**:
+   ```bash
+   K6_WEB_DASHBOARD=true K6_WEB_DASHBOARD_EXPORT=reports/k6-web-dashboard.html k6 run src/main.js
+   ```
+   O arquivo gerado fica salvo em `reports/k6-web-dashboard.html` e pode ser aberto diretamente no navegador.
 
 ---
 
